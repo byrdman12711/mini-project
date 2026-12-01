@@ -21,11 +21,9 @@
           <h1 class="logo__text"><b>Frontend</b> Simplified</h1>
         </div>
         <ul>
-          
-            <li><a href="#about">About</a></li>
-            <li><a href="#social">Social</a></li>
-            <li><a href="#contact">Contact Us</a></li>
-          
+          <li><a href="#about">About</a></li>
+          <li><a href="#social">Social</a></li>
+          <li><a href="#contact">Contact Us</a></li>
         </ul>
       </nav>
 
@@ -65,7 +63,6 @@
     <main>
       <!-- ABOUT -->
 
-
       <section id="about">
         <div class="row about__row">
           <div class="section__card section__card--about">
@@ -86,7 +83,7 @@
                 </p>
               </div>
               <figure class="section__img--wrapper">
-                <img src="./assets/reading.png" alt="about image">
+                <img src="./assets/reading.png" alt="about image" />
               </figure>
             </div>
           </div>
@@ -95,14 +92,16 @@
 
       <!-- SOCIAL -->
 
-
       <section id="social">
         <div class="row social__row">
           <div class="section__card section__card--social">
             <h1 class="section__title">Social</h1>
             <div class="section__description">
-               <figure class="section__img--wrapper">
-                <img src="./assets/social.png" alt="friends reading map image">
+              <figure class="section__img--wrapper">
+                <img
+                  src="./assets/social.png"
+                  alt="friends reading map image"
+                />
               </figure>
               <div class="sectiion__description--wrapper">
                 <p class="section__description--para">
@@ -118,11 +117,46 @@
                   blanditiis adipisci ea impedit architecto harum?
                 </p>
               </div>
-             
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+
+      <section id="contact">
+        <div class="row contact__row">
+          <div class="section__card section__card--contact">
+            <h1 class="section__title">Contact</h1>
+            <div class="section__description">
+              <form action="" class="">
+                <span class="email">Email</span>
+                <input type="email" placeholder="jane@example.com" />
+                <span>Message</span>
+                <textarea type="text" placeholder="">cool website, lets get connected
+                </textarea>
+                <button>Contact us</button>
+              </form>
+              <div class="sectiion__description--wrapper">
+                <a href="#contact" class="contact__email"></a>
+              </div>
             </div>
           </div>
         </div>
       </section>
     </main>
+    <footer>
+      <div class="logo footer__logo">
+        <img src="./assets/fes-logo.png" alt="fes__logo" class="logo__img" />
+           <h1 class="logo__text"><b>Frontend</b> Simplified</h1>
+      </div>
+      <div class="footer__links">
+        <a href="#about" class="footer__link">About</a>
+        <a href="#social" class="footer__link">Social</a>
+        <a href="#contact" class="footer__link">Contact</a>
+        <a href="#" class="footer__link">Course</a>
+      </div>
+      <p> &copy 2024 Frontend Simplified. All rights reserved.</p>
+    </footer>
   </body>
 </html>
