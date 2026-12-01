@@ -342,10 +342,17 @@ Smaller Screens
 
 */
 
-@media(max-width: 1024px;){
+@media(max-width: 768px){
     .section__description--para{
         font-size: 20px;
+        
     }
+
+    .section__description{
+        flex-direction:column;
+    }
+
+    
 }
 
 
